@@ -1,0 +1,5 @@
+{
+  "name": "JS Float Visualizer",
+  "description": "An interactive tool to visualize IEEE 754 Double-Precision Floating-Point numbers in JavaScript, demonstrating binary representation and floating-point addition behavior.",
+  "requestFramePermissions": []
+}
